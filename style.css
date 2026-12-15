@@ -221,7 +221,7 @@ body {
 .hero-titre {
     font-family: 'CherryBomb', sans-serif;
     font-size: clamp(2.4rem, 6vw, 3.6rem);
-    line-height: 1.15;
+    line-height: 1.35;
     color: var(--rouge);
     text-transform: uppercase;
     margin-bottom: 6px;
@@ -229,6 +229,7 @@ body {
 
 .hero-titre .highlight-jaune {
     display: inline-block;
+    line-height: 1.15;
     background-color: var(--jaune);
     color: var(--rouge);
     padding: 0 10px;
@@ -835,6 +836,18 @@ body {
     opacity: 0;
     transition: opacity 0.25s;
     pointer-events: none;
+}
+
+.portfolio-legende {
+    position: relative;
+    z-index: 1;
+    padding: 10px 6px 4px;
+    font-family: 'PlaypenSans', sans-serif;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--bleu);
+    background-color: var(--creme);
+    text-align: center;
 }
 
 .portfolio-item-overlay span {
